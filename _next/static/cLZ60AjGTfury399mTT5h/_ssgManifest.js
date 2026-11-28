@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fadmin\u002F[section]","\u002Fes\u002F[...resto]","\u002Fes\u002Fpedidos\u002F[ref]","\u002Fes\u002Fproducto\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
