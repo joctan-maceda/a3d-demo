@@ -1,0 +1,167 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1xx-i6vk6tybb.js"
+3:I[88931,["$2"],"default"]
+4:I[12408,["$2"],"default"]
+6:"/_next/static/chunks/264h-p_-6bd9z.js"
+7:"/_next/static/chunks/1zrvgh-4gkofv.js"
+8:I[23643,["$2","$6","$7"],"CartProvider"]
+9:I[3569,["$2","$6","$7"],"AnnouncementBar"]
+a:I[3569,["$2","$6","$7"],"Header"]
+b:I[9624,["$2","$6","$7"],"Image"]
+c:I[24277,["$2","$6","$7"],""]
+1b:"ViewportBoundary"
+1c:I[61390,["$2"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[61390,["$2"],"$1e"]
+20:"$Sreact.suspense"
+22:I[13717,["$2"],"default",1]
+:HL["/_next/static/chunks/17ibfspm-_8gu.css","style"]
+:HL["/_next/static/media/22a701959b157a82-s.p.2o7m9ogm38dql.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/6bafae418e8a1b08-s.p.3o_v2fun1jzxk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/e683b1ee568be024-s.p.0sv86lbjkn8rn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+16:X
+19:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L1a","p":false,"v":null}}]]
+17:[["children",{"s":{"n":"doc","t":"d","k":"privacidad","s":[]},"h":512,"d":{"r":"$L18","p":false,"v":"$16"},"c":"$Q19"}]]
+14:[["children",{"s":"legal","h":512,"d":{"r":"$L15","p":false,"v":"$16"},"c":"$Q17"}]]
+5:[["children",{"s":"es","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/264h-p_-6bd9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1zrvgh-4gkofv.js","async":true,"nonce":"$undefined"}]],["$","$L8",null,{"children":[["$","a",null,{"href":"#contenido","className":"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2","children":"Saltar al contenido"}],["$","$L9",null,{}],["$","$La",null,{}],["$","main",null,{"id":"contenido","className":"flex-1","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-24 border-t border-line","children":[["$","div",null,{"className":"mx-auto grid max-w-(--container-site) gap-10 px-5 py-14 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr] lg:px-10","children":[["$","div",null,{"className":"flex flex-col gap-4","children":[["$","$Lb",null,{"src":"/brand/a3d-logo.svg","alt":"a3d · arquitectura tres de","width":150,"height":92,"className":"h-16 w-auto self-start"}],["$","p",null,{"className":"max-w-xs text-[14px] text-ink-soft","children":"Proyectos de casas y recursos de arquitectura listos para descargar, hechos por arquitectos en México."}],["$","p",null,{"className":"text-[14px] text-ink","children":["$","a",null,{"href":"mailto:support@a3d.one","className":"hover:text-brand","children":"support@a3d.one"}]}]]}],[["$","div","Tienda",{"children":[["$","h2",null,{"className":"mb-4 font-display text-[16px] font-medium text-ink","children":"Tienda"}],["$","ul",null,{"className":"space-y-2 text-[14px] text-ink","children":[["$","li","/es/planos-de-casas",{"children":["$","$Lc",null,{"href":"/es/planos-de-casas","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Planos de casas"}]}],["$","li","/es/planos-de-casas?categoria=casa-1-piso",{"children":["$","$Lc",null,{"href":"/es/planos-de-casas?categoria=casa-1-piso","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Casa 1 piso"}]}],["$","li","/es/planos-de-casas?categoria=casa-2-pisos",{"children":["$","$Lc",null,{"href":"/es/planos-de-casas?categoria=casa-2-pisos","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Casa 2 pisos"}]}],"$Ld","$Le","$Lf"]}]]}],"$L10","$L11"]]}],"$L12"]}],"$L13"]}]]}],"p":false,"v":null},"c":"$Q14"}]]
+0:{"P":null,"c":["","es","legal","privacidad",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/17ibfspm-_8gu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1xx-i6vk6tybb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","className":"Tuw8eG_variable QouEQG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col font-sans text-[15px] leading-relaxed","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$22",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/17ibfspm-_8gu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"SxkEEx1kwNtOKndob0tLx"}
+24:I[61390,["$2"],"OutletBoundary"]
+d:["$","li","/es/productos-digitales",{"children":["$","$Lc",null,{"href":"/es/productos-digitales","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Productos digitales"}]}]
+e:["$","li","/es/servicios",{"children":["$","$Lc",null,{"href":"/es/servicios","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Servicios"}]}]
+f:["$","li","/es/portafolio",{"children":["$","$Lc",null,{"href":"/es/portafolio","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Portafolio"}]}]
+10:["$","div","Ayuda",{"children":[["$","h2",null,{"className":"mb-4 font-display text-[16px] font-medium text-ink","children":"Ayuda"}],["$","ul",null,{"className":"space-y-2 text-[14px] text-ink","children":[["$","li","/es/pedidos/recuperar",{"children":["$","$Lc",null,{"href":"/es/pedidos/recuperar","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Recuperar mis descargas"}]}],["$","li","/es/factura/solicitar",{"children":["$","$Lc",null,{"href":"/es/factura/solicitar","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Solicitar factura"}]}],["$","li","/es/cuenta",{"children":["$","$Lc",null,{"href":"/es/cuenta","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Mi cuenta"}]}],["$","li","/es/blog",{"children":["$","$Lc",null,{"href":"/es/blog","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Blog"}]}]]}]]}]
+11:["$","div","Legal",{"children":[["$","h2",null,{"className":"mb-4 font-display text-[16px] font-medium text-ink","children":"Legal"}],["$","ul",null,{"className":"space-y-2 text-[14px] text-ink","children":[["$","li","/es/legal/terminos",{"children":["$","$Lc",null,{"href":"/es/legal/terminos","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Términos y condiciones"}]}],["$","li","/es/legal/licencia",{"children":["$","$Lc",null,{"href":"/es/legal/licencia","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Licencia de uso"}]}],["$","li","/es/legal/reembolsos",{"children":["$","$Lc",null,{"href":"/es/legal/reembolsos","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Reembolsos"}]}],["$","li","/es/legal/descargas",{"children":["$","$Lc",null,{"href":"/es/legal/descargas","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Política de descargas"}]}],["$","li","/es/legal/aviso-tecnico",{"children":["$","$Lc",null,{"href":"/es/legal/aviso-tecnico","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Aviso técnico"}]}],["$","li","/es/legal/privacidad",{"children":["$","$Lc",null,{"href":"/es/legal/privacidad","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Privacidad"}]}],["$","li","/es/legal/cookies",{"children":["$","$Lc",null,{"href":"/es/legal/cookies","className":"inline-block transition-[color,transform] duration-200 hover:translate-x-1 hover:text-brand","children":"Cookies"}]}]]}]]}]
+12:["$","div",null,{"className":"bg-cream","children":[["$","div",null,{"className":"mx-auto max-w-(--container-site) overflow-hidden px-5 pt-2 lg:px-10","aria-hidden":true,"children":["$","p",null,{"className":"reveal select-none whitespace-nowrap text-center font-display text-[8.6vw] font-semibold leading-[0.9] tracking-[-0.04em] text-sand lg:text-[104px]","children":"arquitectura tres de"}]}],["$","div",null,{"className":"mx-auto flex max-w-(--container-site) flex-col gap-4 px-5 py-6 text-[12.5px] text-ink-soft md:flex-row md:items-center md:justify-between lg:px-10","children":[["$","p",null,{"children":"© 2026 A3D · Arquitectura Tres De · Zabdiel Morales Padilla · RFC MOPZ900814BH3 · Puebla, México. Precios en USD con impuestos incluidos."}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","aria-label":"Formas de pago","children":[["$","li","VISA",{"className":"rounded-[3px] border border-line bg-white px-2 py-1 text-[11px] font-medium text-ink","children":"VISA"}],["$","li","Mastercard",{"className":"rounded-[3px] border border-line bg-white px-2 py-1 text-[11px] font-medium text-ink","children":"Mastercard"}],["$","li","AMEX",{"className":"rounded-[3px] border border-line bg-white px-2 py-1 text-[11px] font-medium text-ink","children":"AMEX"}],["$","li","Apple Pay",{"className":"rounded-[3px] border border-line bg-white px-2 py-1 text-[11px] font-medium text-ink","children":"Apple Pay"}],["$","li","Google Pay",{"className":"rounded-[3px] border border-line bg-white px-2 py-1 text-[11px] font-medium text-ink","children":"Google Pay"}]]}]]}]]}]
+13:["$","p",null,{"className":"pointer-events-none fixed bottom-3 right-3 z-30 rounded-full bg-ink/85 px-3 py-1 text-[11px] font-medium tracking-wide text-white","children":"PROTOTIPO · datos de ejemplo"}]
+15:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+18:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1a:["$","$1","c",{"children":[["$","$20",null,{"fallback":["$","div",null,{"className":"min-h-[60vh]","aria-busy":"true"}],"children":"$L23"}],null,["$","$L24",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+16:C
+26:T1983,<h2>7.1 Responsable</h2>
+<p><strong>Zabdiel Morales Padilla</strong>, RFC <strong>MOPZ900814BH3</strong>, con domicilio en <strong>Calle Anaxímenes 150 A, C.P. 72565, Puebla, Puebla</strong>, México, operando <strong>A3D · Arquitectura Tres De</strong> (a3d.one), es responsable del tratamiento de tus datos personales, conforme a la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares</strong> vigente.</p>
+<p>Contacto de privacidad: <code>privacy@a3d.one</code>.</p>
+<h2>7.2 Datos que recabamos</h2>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Datos</th>
+<th>Cuándo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Identificación y contacto</td>
+<td>Correo electrónico; nombre (opcional); país</td>
+<td>Compra, cuenta, soporte</td>
+</tr>
+<tr>
+<td>Datos de la compra</td>
+<td>Productos, importe, fecha, referencia, país de facturación</td>
+<td>Compra</td>
+</tr>
+<tr>
+<td>Datos de pago</td>
+<td><strong>No los recabamos.</strong> Los procesa Stripe. Recibimos el estado, los últimos dígitos, tipo y país de la tarjeta</td>
+<td>Compra</td>
+</tr>
+<tr>
+<td>Datos fiscales</td>
+<td>RFC, nombre o razón social, código postal, régimen fiscal, uso del CFDI</td>
+<td>Solo si pides factura</td>
+</tr>
+<tr>
+<td>Datos técnicos</td>
+<td>Dirección IP (guardamos una versión cifrada irreversible para seguridad), navegador, fecha y hora de accesos y descargas</td>
+<td>Uso del Sitio</td>
+</tr>
+<tr>
+<td>Contenido que nos envías</td>
+<td>Mensajes, planos, imágenes y archivos adjuntos</td>
+<td>Solicitud de servicios y soporte</td>
+</tr>
+</tbody></table>
+<p>No recabamos datos personales sensibles. Te pedimos no incluirlos en los mensajes o archivos que nos envías.</p>
+<h2>7.3 Para qué los usamos</h2>
+<p><strong>Finalidades necesarias</strong> (sin ellas no podemos darte el servicio):</p>
+<ol>
+<li>Procesar tu pedido, cobrar y entregarte los archivos.</li>
+<li>Enviarte confirmaciones, enlaces de acceso y avisos de tu compra.</li>
+<li>Emitir facturas y cumplir obligaciones fiscales y contables.</li>
+<li>Atender soporte, reembolsos y reclamaciones.</li>
+<li>Prevenir fraude y abusos; proteger la seguridad del Sitio y probar la aceptación de nuestros términos.</li>
+<li>Atender solicitudes de servicios personalizados.</li>
+</ol>
+<p><strong>Finalidades que no son necesarias</strong> (solo con tu consentimiento):</p>
+<ol start="7">
+<li>Enviarte novedades, ofertas y artículos del blog por correo.</li>
+</ol>
+<p>Puedes negarte a la finalidad 7 sin afectar tu compra, marcando o no la casilla correspondiente, o dándote de baja en cualquier correo.</p>
+<h2>7.4 Con quién los compartimos</h2>
+<p>No vendemos tus datos. Los compartimos con proveedores que nos ayudan a operar, solo para lo necesario:</p>
+<table>
+<thead>
+<tr>
+<th>Proveedor</th>
+<th>Para qué</th>
+<th>Ubicación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Stripe</td>
+<td>Procesar pagos</td>
+<td>EE. UU. / global</td>
+</tr>
+<tr>
+<td>Cloudflare</td>
+<td>Red, seguridad y almacenamiento de archivos</td>
+<td>EE. UU. / global</td>
+</tr>
+<tr>
+<td>Resend (o proveedor de correo equivalente)</td>
+<td>Enviar correos transaccionales</td>
+<td>EE. UU.</td>
+</tr>
+<tr>
+<td>Proveedor de servidor (VPS)</td>
+<td>Alojar la aplicación y la base de datos</td>
+<td>EE. UU.</td>
+</tr>
+<tr>
+<td>Proveedor autorizado de certificación (PAC), p. ej. Facturapi</td>
+<td>Timbrar facturas (CFDI)</td>
+<td>México</td>
+</tr>
+<tr>
+<td>Sentry</td>
+<td>Registro de errores técnicos, sin datos personales por configuración</td>
+<td>EE. UU.</td>
+</tr>
+<tr>
+<td>Autoridades</td>
+<td>Cuando la ley lo exija (SAT, autoridades judiciales)</td>
+<td>México</td>
+</tr>
+</tbody></table>
+<p>Estas <strong>transferencias</strong> y <strong>remisiones</strong> se realizan para cumplir la relación contigo o por obligación legal. Al aceptar este aviso consientes las transferencias necesarias a estos proveedores, incluidas las que se realizan fuera de México.</p>
+<h2>7.5 Cuánto tiempo los conservamos</h2>
+<p>Pedidos, pagos y facturas: <strong>5 años</strong> (o más si la ley fiscal lo exige). Aceptaciones y registros de descarga: 5 años. Solicitudes de servicios y archivos adjuntos: 24 meses desde el cierre. Carritos abandonados: 30 días. Registros técnicos: 90 días. Pasado el plazo, los eliminamos o anonimizamos de forma segura.</p>
+<h2>7.6 Tus derechos</h2>
+<p>Tienes derecho a <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong>, <strong>cancelarlos</strong>, <strong>oponerte</strong> a su tratamiento (derechos ARCO), así como a <strong>revocar tu consentimiento</strong>, <strong>limitar</strong> su uso o divulgación y, en su caso, a la <strong>portabilidad</strong>.</p>
+<p><strong>Cómo ejercerlos:</strong> escribe a <code>privacy@a3d.one</code> con tu nombre, correo de compra, descripción clara de lo que pides y una copia de una identificación oficial. Te responderemos en un máximo de <strong>20 días hábiles</strong> y, si procede, aplicaremos tu petición en los plazos legales.</p>
+<p>La cancelación no procede mientras debamos conservar los datos por obligación legal (por ejemplo, fiscal). En ese caso los bloqueamos y los usamos solo para esa obligación.</p>
+<p>Si consideras que tu derecho no fue atendido, puedes acudir a la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>, autoridad de protección de datos en posesión de particulares.</p>
+<h2>7.7 Seguridad</h2>
+<p>Aplicamos medidas técnicas y administrativas razonables: conexión cifrada (HTTPS), acceso restringido con autenticación de doble factor para el personal, archivos privados, datos fiscales cifrados, respaldos cifrados y registros de auditoría. Ningún sistema es infalible; si ocurre una vulneración que afecte tus derechos, te lo notificaremos conforme a la ley.</p>
+<h2>7.8 Cookies</h2>
+<p>Usamos solo cookies necesarias (ver documento 8).</p>
+<h2>7.9 Menores</h2>
+<p>El Sitio no está dirigido a menores de 18 años. Si detectamos datos de un menor sin autorización, los eliminaremos.</p>
+<h2>7.10 Residentes de EE. UU.</h2>
+<p>No vendemos ni compartimos tu información personal para publicidad entre contextos. Puedes pedir acceso, corrección o eliminación escribiendo a <code>privacy@a3d.one</code>; aplicaremos lo que permita la ley, salvo los datos que debamos conservar por razones fiscales o legales.</p>
+<h2>7.11 Cambios</h2>
+<p>Publicaremos cualquier cambio en esta página con su fecha y versión. Si el cambio afecta las finalidades, te lo informaremos por correo cuando tengamos tu dirección.</p>
+23:["$","div",null,{"className":"mx-auto grid max-w-(--container-site) gap-10 px-5 pb-10 pt-12 lg:grid-cols-[230px_1fr] lg:px-10","children":[["$","aside",null,{"aria-label":"Documentos legales","className":"lg:sticky lg:top-[120px] lg:self-start","children":[["$","p",null,{"className":"mb-3 font-display text-[15px] font-medium text-ink","children":"Legal"}],["$","ul",null,{"className":"flex flex-wrap gap-x-4 gap-y-2 text-[14px] lg:flex-col","children":[["$","li","terminos",{"children":["$","$Lc",null,{"href":"/es/legal/terminos","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Términos y condiciones"}]}],["$","li","licencia",{"children":["$","$Lc",null,{"href":"/es/legal/licencia","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Licencia de uso"}]}],["$","li","reembolsos",{"children":["$","$Lc",null,{"href":"/es/legal/reembolsos","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Reembolsos y cancelaciones"}]}],["$","li","descargas",{"children":["$","$Lc",null,{"href":"/es/legal/descargas","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Entrega y descargas"}]}],["$","li","aviso-tecnico",{"children":["$","$Lc",null,{"href":"/es/legal/aviso-tecnico","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Aviso técnico"}]}],["$","li","servicios",{"children":["$","$Lc",null,{"href":"/es/legal/servicios","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Servicios personalizados"}]}],["$","li","privacidad",{"children":["$","$Lc",null,{"href":"/es/legal/privacidad","aria-current":"page","className":"font-medium text-brand","children":"Aviso de privacidad"}]}],["$","li","cookies",{"children":["$","$Lc",null,{"href":"/es/legal/cookies","aria-current":"$undefined","className":"text-ink hover:text-brand","children":"Cookies"}]}]]}]]}],["$","article",null,{"className":"max-w-3xl","children":[["$","div",null,{"className":"flex items-center gap-3 ","children":[false,["$","p",null,{"className":"text-[12.5px] font-medium uppercase tracking-[0.16em] text-ink-soft text-brand","children":"Versión 1.0 · Vigente desde su publicación"}],["$","span",null,{"className":"dim-line draw-x relative w-10 md:w-14","aria-hidden":true}]]}],["$","h1",null,{"className":"mt-3 font-display text-[30px] font-semibold leading-tight text-ink md:text-[38px]","children":"Aviso de Privacidad"}],["$","div",null,{"className":"legal-prose mt-8","dangerouslySetInnerHTML":{"__html":"$26"}}]]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+27:I[8969,["$2"],"IconMark"]
+21:[["$","title","0",{"children":"Aviso de privacidad · A3D"}],["$","meta","1",{"name":"description","content":"Planos de casas, recursos de arquitectura y servicios de modelado y render."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.28wdl79b5rc89.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/icon.svg?icon.2ussjgdyw4fit.svg","sizes":"any","type":"image/svg+xml"}],["$","link","5",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3t9bfu0ha3jo2.png","sizes":"180x180","type":"image/png"}],["$","$L27","6",{}]]
+25:null
